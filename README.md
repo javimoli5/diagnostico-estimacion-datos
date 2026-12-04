@@ -1,4 +1,5 @@
 📊 Diagnóstico y Estimación de Datos (Panel Interactivo) 💻
+
 Sube 📤 un archivo CSV o Excel, mira 👀 si el dataset tiene buena señal para estimar lo que buscas (con porcentaje y veredicto claro ✅) y prueba 🔮 con un caso nuevo.
 
 🌐 1. Usar la página directamente en el navegador
