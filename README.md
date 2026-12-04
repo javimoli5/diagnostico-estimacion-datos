@@ -25,11 +25,13 @@ Entra 📂 a la carpeta donde tengas descargado el proyecto:
 - Windows (PowerShell):
 
 python -m venv .venv
+
 .\.venv\Scripts\Activate.ps1
 
 - MAC / Linux:
 
 python3 -m venv .venv
+
 source .venv/bin/activate
 
 2. Instala las librerías 📦:
