@@ -15,6 +15,7 @@ Requisitos 🐍: tener Python 3.11, 3.12 o 3.13 instalado.
 Clona el repositorio 📥 y entra en la carpeta:
 
 git clone https://github.com/javimoli5/diagnostico-estimacion-datos.git
+
 cd diagnostico-estimacion-datos
 
 Entra 📂 a la carpeta donde tengas descargado el proyecto:
