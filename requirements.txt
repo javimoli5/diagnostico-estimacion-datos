@@ -1,11 +1,5 @@
-Estas son las librerías necesarias para arrancar el programa desde la terminal o desde cualquier editor de texto (el que se ha usado para su desarrollo ha sido Visual Studio Code):
-
-• streamlit: Herramienta para crear aplicaciones web interactivas y paneles de datos rápidamente usando solo código Python, sin necesidad de saber desarrollo web (HTML, CSS o JavaScript).
-
-• pandas: Librería fundamental para la manipulación y el análisis de datos; permite trabajar con tablas estructuradas (DataFrames) para limpiar, filtrar y transformar información fácilmente.
-
-• numpy: Biblioteca base para el cálculo numérico y científico en Python, especializada en realizar operaciones matemáticas de alto rendimiento sobre arreglos y matrices multidimensionales.
-
-• scikit-learn: Librería estándar para el aprendizaje automático (machine learning), que ofrece herramientas listas para usar en tareas de clasificación, regresión, agrupamiento y preprocesamiento de datos.
-
-• openpyxl: Herramienta diseñada específicamente para leer, escribir y modificar archivos de Microsoft Excel (en formatos .xlsx, .xlsm, etc.) directamente desde Python.
+streamlit
+pandas
+numpy
+scikit-learn
+openpyxl
